@@ -4,6 +4,11 @@ All notable changes to Trovekeeper are documented here.
 
 ## [Unreleased]
 
+## [1.0.4] - 2026-12-20
+
+### Changed
+- Retail interface 120107 (12.1.7)
+
 ## [1.0.3] - 2026-11-08
 
 ### Added

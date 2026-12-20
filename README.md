@@ -9,7 +9,7 @@ together make up *Midnight: Leave No Treasure Unfound* and the *Treasure Seeker*
 title. The bountiful list covers whatever the game is running, Midnight or The
 War Within.
 
-![Interface](https://img.shields.io/badge/Interface-120105-blue) ![Version](https://img.shields.io/badge/Version-1.0.1-green)
+![Interface](https://img.shields.io/badge/Interface-120107-blue) ![Version](https://img.shields.io/badge/Version-1.0.4-green)
 
 ## What it does
 
@@ -149,7 +149,7 @@ purpose. Trovekeeper ships no chest coordinates for them.
 
 ## Requirements
 
-- World of Warcraft: Midnight, interface 120105. Not World of Warcraft: Forever: its
+- World of Warcraft: Midnight, interface 120107. Not World of Warcraft: Forever: its
   client does not load Blizzard's delve UI (`Blizzard_DelvesDifficultyPicker`,
   `AllowLoadGameType: standard`), and Midnight's delves are not part of it
 - [TomTom](https://www.curseforge.com/wow/addons/tomtom) for waypoints. Without
